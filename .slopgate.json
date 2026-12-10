@@ -1,0 +1,9 @@
+{
+  "exclude": [
+    "assets/vendor/**",
+    "node_modules/**",
+    "package-lock.json",
+    "**/*.min.js",
+    "**/*.map"
+  ]
+}
